@@ -33,6 +33,8 @@ A React, Node.js and MySQL operations dashboard demonstrating secure session aut
 
 ## Let's connect
 
+[Professional portfolio](https://ivanpedrosd3.github.io/developer-portfolio/) · [Português](https://ivanpedrosd3.github.io/developer-portfolio/pt/)
+
 [LinkedIn](https://www.linkedin.com/in/ivanpedro/) · [Public repositories](https://github.com/ivanpedrosd3?tab=repositories)
 
 *Disponível para projetos freelance e parcerias com empresas de tecnologia.*
