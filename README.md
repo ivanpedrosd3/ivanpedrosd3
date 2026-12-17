@@ -17,11 +17,15 @@ Based in Brazil. Open to freelance projects and partnerships with software house
 | Engineering | Git, Linux, debugging, automated testing, deployment |
 | Computer vision | YOLO, OCR, license plate recognition |
 
-## Featured project
+## Featured projects
 
 **[WhatsApp Cloud API Demo](https://github.com/ivanpedrosd3/whatsapp-cloud-api-demo)**
 
 A Node.js demonstration of WhatsApp Cloud API integration, with a mock-first approach for local development and testing.
+
+**[Pix Payment Integration Demo](https://github.com/ivanpedrosd3/pix-payment-demo)**
+
+A Node.js, React and MySQL checkout demonstrating simulated Pix payments, signed webhooks, idempotency, reconciliation, automated tests and documented accessibility evaluation. No real transactions are performed.
 
 ## Let's connect
 
