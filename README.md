@@ -11,7 +11,7 @@ Based in Brazil. Open to freelance projects and partnerships with software house
 | Area | Technologies |
 | --- | --- |
 | Backend | Node.js, JavaScript, REST APIs, Webhooks, RabbitMQ |
-| Web & mobile | React, Flutter, Dart, Android e iOS|
+| Web & mobile | React, Flutter, Dart, Android, iOS |
 | Databases | MySQL, MongoDB, SQL |
 | Integrations | WhatsApp Cloud API, Pix, payment gateways |
 | Engineering | Git, Linux, debugging, automated testing, deployment |
@@ -33,7 +33,7 @@ A React, Node.js and MySQL operations dashboard demonstrating secure session aut
 
 **[Plate Recognition Lab](https://github.com/ivanpedrosd3/plate-recognition-demo)**
 
-A Flutter and Dart demonstration of on-device plate-region detection, character segmentation and pixel-based template OCR in synthetic grayscale scenes, with automated tests and no real vehicle data or trained YOLO model.
+A Flutter and Dart demonstration of on-device license plate OCR on vehicle photographs, including automatic scanning of uploaded images, region overlays and uncertain-result rejection. Public examples use fictional plate identifiers; no external OCR API. [Try the web demo](https://ivanpedrosd3.github.io/plate-recognition-demo/).
 
 ## Let's connect
 
