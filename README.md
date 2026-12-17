@@ -27,6 +27,10 @@ A Node.js demonstration of WhatsApp Cloud API integration, with a mock-first app
 
 A Node.js, React and MySQL checkout demonstrating simulated Pix payments, signed webhooks, idempotency, reconciliation, automated tests and documented accessibility evaluation. No real transactions are performed.
 
+**[Full Stack Admin Dashboard](https://github.com/ivanpedrosd3/fullstack-admin-dashboard)**
+
+A React, Node.js and MySQL operations dashboard demonstrating secure session authentication, role-based access, customer and order management, transactional auditing, automated tests and documented accessibility evaluation using fictional data.
+
 ## Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/ivanpedro/) · [Public repositories](https://github.com/ivanpedrosd3?tab=repositories)
