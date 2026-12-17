@@ -11,7 +11,7 @@ Based in Brazil. Open to freelance projects and partnerships with software house
 | Area | Technologies |
 | --- | --- |
 | Backend | Node.js, JavaScript, REST APIs, Webhooks, RabbitMQ |
-| Web & mobile | React, Flutter, Dart, Android |
+| Web & mobile | React, Flutter, Dart, Android e iOS|
 | Databases | MySQL, MongoDB, SQL |
 | Integrations | WhatsApp Cloud API, Pix, payment gateways |
 | Engineering | Git, Linux, debugging, automated testing, deployment |
