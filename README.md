@@ -31,6 +31,10 @@ A Node.js, React and MySQL checkout demonstrating simulated Pix payments, signed
 
 A React, Node.js and MySQL operations dashboard demonstrating secure session authentication, role-based access, customer and order management, transactional auditing, automated tests and documented accessibility evaluation using fictional data.
 
+**[Plate Recognition Lab](https://github.com/ivanpedrosd3/plate-recognition-demo)**
+
+A Flutter and Dart demonstration of on-device plate-region detection, character segmentation and pixel-based template OCR in synthetic grayscale scenes, with automated tests and no real vehicle data or trained YOLO model.
+
 ## Let's connect
 
 [Professional portfolio](https://ivanpedrosd3.github.io/developer-portfolio/) · [Português](https://ivanpedrosd3.github.io/developer-portfolio/pt/)
