@@ -1,16 +1,30 @@
-## Hi there 👋
+# Ivan Pedro
 
-<!--
-**ivanpedrosd3/ivanpedrosd3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer · IT Coordinator**
 
-Here are some ideas to get you started:
+I build web and mobile applications, REST APIs, system integrations and business automation. My focus is turning business requirements into reliable, maintainable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Brazil. Open to freelance projects and partnerships with software houses.
+
+## Technical focus
+
+| Area | Technologies |
+| --- | --- |
+| Backend | Node.js, JavaScript, REST APIs, Webhooks, RabbitMQ |
+| Web & mobile | React, Flutter, Dart, Android |
+| Databases | MySQL, MongoDB, SQL |
+| Integrations | WhatsApp Cloud API, Pix, payment gateways |
+| Engineering | Git, Linux, debugging, automated testing, deployment |
+| Computer vision | YOLO, OCR, license plate recognition |
+
+## Featured project
+
+**[WhatsApp Cloud API Demo](https://github.com/ivanpedrosd3/whatsapp-cloud-api-demo)**
+
+A Node.js demonstration of WhatsApp Cloud API integration, with a mock-first approach for local development and testing.
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/ivanpedro/) · [Public repositories](https://github.com/ivanpedrosd3?tab=repositories)
+
+*Disponível para projetos freelance e parcerias com empresas de tecnologia.*
