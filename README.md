@@ -10,11 +10,11 @@ Based in Brazil. Open to freelance projects and partnerships with software house
 
 | Area | Technologies |
 | --- | --- |
-| Backend | Node.js, JavaScript, REST APIs, Webhooks, RabbitMQ |
+| Backend | Node.js, JavaScript, TypeScript, REST APIs, Webhooks, RabbitMQ |
 | Web & mobile | React, Flutter, Dart, Android, iOS |
 | Databases | MySQL, MongoDB, SQL |
 | Integrations | WhatsApp Cloud API, Pix, payment gateways |
-| Engineering | Git, Linux, debugging, automated testing, deployment |
+| Engineering | Git, Linux, Docker, n8n, debugging, automated testing, deployment |
 | Computer vision | YOLO, OCR, license plate recognition |
 
 ## Featured projects
@@ -34,6 +34,18 @@ A React, Node.js and MySQL operations dashboard demonstrating secure session aut
 **[Plate Recognition Lab](https://github.com/ivanpedrosd3/plate-recognition-demo)**
 
 A Flutter and Dart demonstration of on-device license plate OCR on vehicle photographs, including automatic scanning of uploaded images, region overlays and uncertain-result rejection. Public examples use fictional plate identifiers; no external OCR API. [Try the web demo](https://ivanpedrosd3.github.io/plate-recognition-demo/).
+
+**[n8n Automation Demo](https://github.com/ivanpedrosd3/n8n-automation-demo)**
+
+Lead intake, enrichment and scheduled follow-up with actual n8n workflows, MySQL persistence and simulated WhatsApp delivery. Verified in Docker CI.
+
+**[Marketplace Payment Split Demo](https://github.com/ivanpedrosd3/marketplace-payment-split-demo)**
+
+React, Node.js and TypeScript demonstration of multi-seller checkout, commission snapshots, signed simulated events, partial refunds, seller-scoped reports and ledger reconciliation. No real payments.
+
+**[AI Agent Orchestration Demo](https://github.com/ivanpedrosd3/ai-agent-orchestration-demo)**
+
+Asynchronous mock agent routing with persistent context, RabbitMQ, MySQL, bounded retries, dead queue, mock token budgets and explicit human approval of synthetic tickets. No external LLM or real actions.
 
 ## Let's connect
 
