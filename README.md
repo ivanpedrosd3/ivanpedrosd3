@@ -8,14 +8,16 @@ Based in Brazil. Open to freelance projects and partnerships with software house
 
 ## Technical focus
 
-| Area | Technologies |
+| Area | Technologies & Skills |
 | --- | --- |
-| Backend | Node.js, JavaScript, TypeScript, REST APIs, Webhooks, RabbitMQ |
-| Web & mobile | React, Flutter, Dart, Android, iOS |
+| Backend | Node.js, Express.js, JavaScript, TypeScript, REST APIs |
+| Web & Mobile | React, HTML, CSS, Flutter, Dart, Android, iOS |
 | Databases | MySQL, MongoDB, SQL |
-| Integrations | WhatsApp Cloud API, Pix, payment gateways |
-| Engineering | Git, Linux, Docker, n8n, debugging, automated testing, deployment |
-| Computer vision | YOLO, OCR, license plate recognition |
+| Integrations | WhatsApp Cloud API, Pix, Webhooks, Payment Gateways, Payment Splitting |
+| Automation & Messaging | n8n, RabbitMQ, Workflow Automation, Event-Driven Architecture |
+| AI & Computer Vision | AI Agent Orchestration, Human-in-the-Loop, YOLO, OCR, License Plate Recognition |
+| Infrastructure & DevOps | Linux, VPS, PM2, Docker, Docker Compose, Git, GitHub Actions, CI/CD |
+| Software Quality | Automated Testing, Integration Testing, Playwright, axe-core, Debugging |
 
 ## Featured projects
 
